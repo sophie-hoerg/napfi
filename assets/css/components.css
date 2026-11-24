@@ -1,0 +1,126 @@
+/*
+ * Components
+ */
+.intro-image {
+  display: block;
+}
+
+/*** Button ***/
+
+.btn-primary,
+.btn-secondary {
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+}
+
+.btn-primary {
+  background-color: var(--theme-color-primary);
+  color: white;
+}
+
+.btn-secondary {
+  background-color: var(--theme-color-secondary);
+  color: white;
+}
+
+
+/*** Image Slider ***/
+
+.projecttheme-image-slider .carousel-inner {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.projecttheme-image-slider .carousel-item,
+.projecttheme-image-slider .carousel-item img {
+  height: 100%;
+}
+
+.projecttheme-image-slider .carousel-item img {
+  object-fit: cover;
+}
+
+/*** Wer sind wir ***/
+
+.wer-sind-wir {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: var(--theme-color-secondary);
+  padding: clamp(4rem, 7vw, 7rem) 0;
+}
+
+.wer-sind-wir__header,
+.wer-sind-wir__content {
+  position: relative;
+  z-index: 2;
+}
+
+.wer-sind-wir__header {
+  margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.wer-sind-wir__header h2 {
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: clamp(2.25rem, 5vw, 4.75rem);
+  line-height: var(--theme-line-height-heading);
+}
+
+.wer-sind-wir__content {
+  width: min(100% - 2rem, 1180px);
+  margin-inline: auto;
+}
+
+.wer-sind-wir__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 1.5rem;
+}
+
+.wer-sind-wir__text {
+  color: var(--theme-color-primary);
+  font-size: clamp(1rem, 1.4vw, 1.35rem);
+}
+
+.wer-sind-wir__wave {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  color: var(--theme-color-primary);
+  pointer-events: none;
+}
+
+.wer-sind-wir__wave svg {
+  display: block;
+  width: 100%;
+  height: clamp(70px, 10vw, 180px);
+}
+
+.wer-sind-wir__wave--top {
+  top: -1px;
+  transform: translateY(-1px);
+  opacity: 0.12;
+}
+
+.wer-sind-wir__wave--bottom {
+  bottom: -1px;
+  color: var(--theme-color-secondary);
+  transform: translateY(1px);
+  filter: drop-shadow(0 -18px 0 var(--theme-color-primary));
+}
+
+@media (max-width: 991.98px) {
+  .wer-sind-wir {
+    padding: 5rem 0 6rem;
+  }
+
+  .wer-sind-wir__content {
+    gap: 2rem;
+  }
+
+  .wer-sind-wir__text {
+    margin-top: 0.5rem;
+  }
+}

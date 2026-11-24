@@ -1,0 +1,81 @@
+/*
+ * Forms
+ *
+ * Add form-specific theme styles here.
+ */
+
+/*** Formular component ***/
+
+.formular-section {
+  width: 100%;
+  max-width: 980px;
+  margin-inline: auto;
+  padding: clamp(3rem, 6vw, 6rem) 0;
+}
+
+.formular-section__header {
+  margin-bottom: 1.25rem;
+}
+
+.formular-section__header h2 {
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: clamp(2.25rem, 5vw, 4.75rem);
+  line-height: var(--theme-line-height-heading);
+}
+
+.formular-section__intro {
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+.formular-section__form {
+  width: 100%;
+}
+
+.formular-section__label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-subheading);
+  font-weight: 600;
+}
+
+.formular-section__input,
+.formular-section__textarea {
+  width: 100%;
+  border: 2px solid var(--theme-color-primary);
+  border-radius: 0.75rem;
+  background: #fff;
+  color: var(--theme-color-primary);
+  box-shadow: none;
+}
+
+.formular-section__input {
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+}
+
+.formular-section__textarea {
+  min-height: 12rem;
+  padding: 1rem;
+  resize: vertical;
+}
+
+.formular-section__input:focus,
+.formular-section__textarea:focus {
+  border-color: var(--theme-color-tertiary);
+  box-shadow: 0 0 0 0.25rem rgb(232 78 15 / 15%);
+}
+
+.formular-section__submit {
+  min-width: 12rem;
+  margin-top: 1rem;
+  border: 0;
+}
+
+@media (max-width: 575.98px) {
+  .formular-section {
+    padding-inline: 1rem;
+  }
+}

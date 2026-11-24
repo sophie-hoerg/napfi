@@ -1,0 +1,25 @@
+/*
+ * Base
+ */
+*,
+*:hover,
+*:focus {
+  outline: 0;
+}
+
+.transition {
+  transition: var(--theme-transition);
+}
+
+#content {
+  min-height: 100vh;
+}
+
+body {
+  background-color: var(--theme-color-body);
+}
+.formular-section {
+  header {
+    display: contents;
+  }
+}
