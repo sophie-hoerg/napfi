@@ -39,6 +39,9 @@ while (have_rows('page_modules')) : the_row();
     case 'text_1col':
       get_template_part('template-parts/flex/layout', 'text-1col'); break;
 
+    case 'infofeld':
+      get_template_part('template-parts/flex/layout', 'infofeld'); break;
+
     case 'text_2col':
       get_template_part('template-parts/flex/layout', 'text-2col'); break;
 
@@ -89,6 +92,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'formular':
       get_template_part('template-parts/flex/layout', 'formular'); break;
+
+    case 'angebote':
+      get_template_part('template-parts/flex/layout', 'angebote'); break;
   }
 
   if (function_exists('section_close')) {

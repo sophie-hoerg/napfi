@@ -7,10 +7,20 @@
 /*** Formular component ***/
 
 .formular-section {
+  position: relative;
   width: 100%;
-  max-width: 980px;
+  max-width: 1325px;
   margin-inline: auto;
-  padding: clamp(3rem, 6vw, 6rem) 0;
+  padding-inline: 100px;
+}
+
+.formular-section__body {
+  position: relative;
+  width: 100%;
+  border: 6px solid var(--theme-color-primary);
+  border-radius: 30px;
+  background: var(--theme-color-body);
+  padding: clamp(2.5rem, 5vw, 53px) clamp(1.25rem, 6vw, 82px);
 }
 
 .formular-section__header {
@@ -18,64 +28,191 @@
 }
 
 .formular-section__header h2 {
+  margin: 0;
   color: var(--theme-color-primary);
   font-family: var(--theme-font-heading);
-  font-size: clamp(2.25rem, 5vw, 4.75rem);
-  line-height: var(--theme-line-height-heading);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1.04;
 }
 
 .formular-section__intro {
   max-width: 700px;
-  margin: 0 auto 2.5rem;
+  margin: 20px auto 2.5rem;
 }
 
-.formular-section__form {
+.formular-section__wpforms,
+.formular-section .wpforms-container,
+.formular-section .wpforms-container-full,
+.formular-section .wpforms-form {
   width: 100%;
+  max-width: none;
+  margin: 0;
 }
 
-.formular-section__label {
-  display: block;
-  margin-bottom: 0.5rem;
+.formular-section .wpforms-field-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 48px;
+}
+
+.formular-section .wpforms-field {
+  margin-bottom: 1.5rem;
+  padding: 0;
+}
+
+.formular-section .wpforms-field-name,
+.formular-section .wpforms-field-email {
+  grid-column: auto;
+}
+
+.formular-section .wpforms-field-textarea {
+  grid-column: 1 / -1;
+}
+
+.formular-section #wpforms-200-field_4-container,
+.formular-section #wpforms-200-field_5-container {
+  display: none !important;
+}
+
+.formular-section .wpforms-field-label,
+.formular-section .wpforms-field-sublabel {
   color: var(--theme-color-primary);
   font-family: var(--theme-font-subheading);
+}
+
+.formular-section .wpforms-field-label {
+  margin-bottom: 0.5rem;
   font-weight: 600;
 }
 
-.formular-section__input,
-.formular-section__textarea {
+.formular-section .wpforms-form input[type="text"],
+.formular-section .wpforms-form input[type="email"],
+.formular-section .wpforms-form input[type="tel"],
+.formular-section .wpforms-form input[type="url"],
+.formular-section .wpforms-form input[type="number"],
+.formular-section .wpforms-form input[type="date"],
+.formular-section .wpforms-form select,
+.formular-section .wpforms-form textarea {
   width: 100%;
+  min-height: 54px;
   border: 2px solid var(--theme-color-primary);
-  border-radius: 0.75rem;
-  background: #fff;
+  border-radius: 30px;
+  background: var(--theme-color-secondary);
   color: var(--theme-color-primary);
   box-shadow: none;
-}
-
-.formular-section__input {
-  min-height: 3.25rem;
   padding: 0.75rem 1rem;
 }
 
-.formular-section__textarea {
-  min-height: 12rem;
-  padding: 1rem;
+.formular-section .wpforms-form textarea {
+  min-height: 362px;
   resize: vertical;
 }
 
-.formular-section__input:focus,
-.formular-section__textarea:focus {
+.formular-section .wpforms-form input:focus,
+.formular-section .wpforms-form select:focus,
+.formular-section .wpforms-form textarea:focus {
   border-color: var(--theme-color-tertiary);
   box-shadow: 0 0 0 0.25rem rgb(232 78 15 / 15%);
+  outline: 0;
 }
 
-.formular-section__submit {
+.formular-section .wpforms-form .wpforms-field-checkbox ul,
+.formular-section .wpforms-form .wpforms-field-radio ul {
+  margin: 0;
+}
+
+.formular-section .wpforms-form .wpforms-submit-container {
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.formular-section .wpforms-form button[type="submit"],
+.formular-section .wpforms-form input[type="submit"] {
   min-width: 12rem;
-  margin-top: 1rem;
-  border: 0;
+  min-height: 3.25rem;
+  border: 2px solid var(--theme-color-primary) !important;
+  border-radius: 999px;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--theme-color-primary) !important;
+  box-shadow: none !important;
+  font-weight: 600;
+}
+
+.formular-section .wpforms-form button[type="submit"]:hover,
+.formular-section .wpforms-form input[type="submit"]:hover,
+.formular-section .wpforms-form button[type="submit"]:focus,
+.formular-section .wpforms-form input[type="submit"]:focus {
+  border: 2px solid var(--theme-color-primary) !important;
+  background: var(--theme-color-primary) !important;
+  background-image: none !important;
+  color: var(--theme-color-secondary) !important;
+  box-shadow: none !important;
+}
+
+.formular-section__paws {
+  position: absolute;
+  z-index: 3;
+  top: 180px;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  max-width: 100vw;
+  height: 484px;
+  pointer-events: none;
+}
+
+.formular-section__paw {
+  display: block;
+  width: 100vw;
+  max-width: none;
+  height: 484px;
+  object-fit: fill;
+  object-position: center;
+}
+
+.formular-section .wpforms-submit-container {
+  position: relative;
+  z-index: 4;
 }
 
 @media (max-width: 575.98px) {
   .formular-section {
     padding-inline: 1rem;
+  }
+
+  .formular-section .wpforms-field-container {
+    grid-template-columns: 1fr;
+  }
+
+  .formular-section .wpforms-field-name,
+  .formular-section .wpforms-field-email,
+  .formular-section .wpforms-field-textarea {
+    grid-column: 1;
+  }
+
+  .formular-section__paws {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .formular-section {
+    padding-inline: 24px;
+  }
+
+  .formular-section__body {
+    padding-inline: 32px;
+  }
+
+  .formular-section__paws {
+    top: 220px;
+    left: calc(50% - 50vw);
+    right: auto;
+    width: 100vw;
+  }
+
+  .formular-section__paw {
+    width: 100vw;
+    height: 310px;
   }
 }

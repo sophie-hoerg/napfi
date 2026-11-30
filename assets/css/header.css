@@ -2,22 +2,22 @@
  * Header
  */
 header {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 53px 1fr 53px;
   align-items: center;
-  position: center;
   width: 100%;
+  min-height: 69px;
   z-index: 1000;
-  top: 0;
-  left: 0;
-  padding: 1rem;
+  padding: 8px 18px;
+  background: var(--theme-color-secondary);
 }
 
 
 @media (min-width: 767px) {
   header {
-    position: relative;
-  padding: 2rem 3rem;
+    grid-template-columns: 53px minmax(0, 1fr);
+    min-height: 69px;
+    padding: 8px 18px;
   }
 }
 
@@ -35,4 +35,15 @@ header {
   .site-logo {
     width: min(100%, 53px);
   }
+}
+
+.site-branding {
+  grid-column: 1;
+  justify-self: start;
+}
+
+#site-navigation {
+  grid-column: 2;
+  justify-self: stretch;
+  width: 100%;
 }

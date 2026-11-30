@@ -10,17 +10,52 @@
 }
 
 #site-navigation .main-menu {
+  position: relative;
+  width: 100%;
   list-style: none;
   display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0;
   margin: 0;
-  gap: 20px;
+  gap: clamp(28px, 4vw, 55px);
 }
 
-#site-navigation .main-menu li a:hover,
-#menu-footer li a:hover {
+#site-navigation .main-menu li a {
   color: var(--theme-color-primary);
-  transition: color 0.3s ease-in-out;
+  font-family: var(--theme-font-subheading);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+#site-navigation .main-menu li:last-child {
+  position: absolute;
+  right: 0;
+  margin-left: 0;
+}
+
+#site-navigation .main-menu li:last-child a {
+  min-width: 112px;
+  min-height: 53px;
+  padding: 10px 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--theme-color-primary);
+  color: var(--theme-color-secondary);
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 600;
+}
+
+#site-navigation .main-menu li:last-child a:hover,
+#site-navigation .main-menu li:last-child a:focus-visible {
+  background: var(--theme-color-tertiary);
+  color: #fff;
 }
 
 #menu-footer {
@@ -29,6 +64,15 @@
   padding: 0;
   margin: 0;
   gap: 20px;
+}
+
+#site-navigation .main-menu li:not(:last-child) a:hover,
+#site-navigation .main-menu li:not(:last-child) a:focus-visible,
+#menu-footer li a:hover {
+  color: var(--theme-color-primary);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
 }
 
 @media (max-width: 767px) {
@@ -128,5 +172,20 @@
     display: block;
     padding: 0.75rem 0;
     text-align: center;
+  }
+
+  #site-navigation .main-menu li:last-child {
+    margin-left: 0;
+  }
+
+  #site-navigation .main-menu li:last-child a {
+    min-width: 0;
+    min-height: 0;
+    padding: 0.75rem 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--theme-color-primary);
+    font-size: 16px;
+    font-style: normal;
   }
 }

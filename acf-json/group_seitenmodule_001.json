@@ -154,6 +154,30 @@
                                 "id": ""
                             },
                             "return_format": "array"
+                        },
+                        {
+                            "key": "field_intro_overlap_image",
+                            "label": "Überlappendes Bild (Blumen)",
+                            "name": "overlap_image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "Optionales einzelnes festes Bild, das unten über den Hero hinausragt.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
                         }
                     ],
                     "min": "",
@@ -1496,6 +1520,48 @@
                             "append": ""
                         },
                         {
+                            "key": "field_mission_subheading",
+                            "label": "Unterüberschrift zentriert",
+                            "name": "subheading",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "Unterüberschrift zwischen Hauptüberschrift und Inhalten",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_mission_body_title",
+                            "label": "Unterüberschrift Textbereich",
+                            "name": "body_title",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "Mehrzeilige Unterüberschrift im linken Textbereich. Unterstützt unterschiedliche Überschriften und Hervorhebungen.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
                             "key": "field_mission_text",
                             "label": "Text",
                             "name": "text",
@@ -1586,6 +1652,40 @@
                             "append": ""
                         },
                         {
+                            "key": "field_wer_sind_wir_subheading",
+                            "label": "Unterüberschrift",
+                            "name": "subheading",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_wer_sind_wir_body_title",
+                            "label": "Unterüberschrift Textbereich",
+                            "name": "body_title",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
                             "key": "field_wer_sind_wir_text",
                             "label": "Text",
                             "name": "text",
@@ -1633,6 +1733,35 @@
                             "mime_types": "",
                             "allow_in_bindings": 0,
                             "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_wer_sind_wir_caption",
+                            "label": "Caption",
+                            "name": "caption",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "Text unter dem Haupttext, Schriftgröße 16px",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_wer_sind_wir_button",
+                            "label": "Button",
+                            "name": "button",
+                            "aria-label": "",
+                            "type": "link",
+                            "instructions": "Zentrierter Button unter dem gesamten Inhalt",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "return_format": "array"
                         }
                     ],
                     "min": "",
@@ -1716,6 +1845,30 @@
                             "placeholder": "",
                             "prepend": "",
                             "append": ""
+                        },
+                        {
+                            "key": "field_formular_overlap_image",
+                            "label": "Überlappendes Bild (Fuchspfoten)",
+                            "name": "overlap_image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "Optionales einzelnes überlappendes Bild zwischen bzw. neben dem Formular.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
                         }
                     ],
                     "min": "",
@@ -1723,6 +1876,257 @@
                     "acfe_flexible_category": [
                         "Interaktive Elemente"
                     ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_angebote": {
+                    "key": "layout_angebote",
+                    "name": "angebote",
+                    "label": "Angebote",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_angebote_items",
+                            "label": "Angebots-Items",
+                            "name": "angebote_items",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Add Row",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_angebot_title",
+                                    "label": "Titel",
+                                    "name": "angebot_title",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_angebot_image",
+                                    "label": "Bild",
+                                    "name": "angebot_image",
+                                    "aria-label": "",
+                                    "type": "image",
+                                    "instructions": "Icon oder Bild des Angebots",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "min_width": 0,
+                                    "min_height": 0,
+                                    "min_size": 0,
+                                    "max_width": 0,
+                                    "max_height": 0,
+                                    "max_size": 0,
+                                    "mime_types": "",
+                                    "uploader": "",
+                                    "acfe_thumbnail": 0
+                                },
+                                {
+                                    "key": "field_angebot_price",
+                                    "label": "Preis",
+                                    "name": "angebot_price",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_angebot_description",
+                                    "label": "Beschreibung",
+                                    "name": "angebot_description",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 3,
+                                    "default_value": "",
+                                    "new_lines": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "acfe_textarea_code": 0
+                                },
+                                {
+                                    "key": "field_angebot_link",
+                                    "label": "Link",
+                                    "name": "angebot_link",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array"
+                                },
+                                {
+                                    "key": "field_angebot_color",
+                                    "label": "Farbe",
+                                    "name": "angebot_color",
+                                    "aria-label": "",
+                                    "type": "select",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "blue": "Blau",
+                                        "green": "Grün",
+                                        "red_orange": "Rot-Orange"
+                                    },
+                                    "default_value": "blue",
+                                    "return_format": "value",
+                                    "multiple": 0,
+                                    "allow_null": 0,
+                                    "ui": 0,
+                                    "ajax": 0,
+                                    "placeholder": "",
+                                    "create_options": 0,
+                                    "save_options": 0,
+                                    "allow_custom": 0,
+                                    "search_placeholder": ""
+                                }
+                            ],
+                            "acfe_repeater_stylised_button": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_infofeld": {
+                    "key": "layout_infofeld",
+                    "name": "infofeld",
+                    "label": "Infofeld",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_infofeld_heading",
+                            "label": "Überschrift",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_infofeld_subheading",
+                            "label": "Unterüberschrift",
+                            "name": "subheading",
+                            "type": "wysiwyg",
+                            "required": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_infofeld_left_image",
+                            "label": "Bild linke untere Ecke",
+                            "name": "left_image",
+                            "type": "image",
+                            "required": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_infofeld_right_image",
+                            "label": "Bild rechte obere Ecke",
+                            "name": "right_image",
+                            "type": "image",
+                            "required": 0,
+                            "wrapper": { "width": "", "class": "", "id": "" },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "preview_size": "medium"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [ "Text" ],
                     "acfe_flexible_render_template": false,
                     "acfe_flexible_render_style": false,
                     "acfe_flexible_render_script": false,
